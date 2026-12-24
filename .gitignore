@@ -1,0 +1,9 @@
+.Xil/
+Lab_6.cache/
+Lab_6.gen/
+Lab_6.hw/
+Lab_6.ip_user_files/
+Lab_6.runs/
+Lab_6.sim/
+*.jou
+*.log
